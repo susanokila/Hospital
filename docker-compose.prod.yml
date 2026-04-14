@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  backend:
+    environment:
+      - DEBUG=False
+      - ALLOWED_HOSTS=your-domain.com,www.your-domain.com
+    restart: always
+
+  frontend:
+    restart: always
+
+  nginx:
+    ports:
+      - "80:80"
+      - "443:443"
+    restart: always

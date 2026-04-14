@@ -1,0 +1,10 @@
+# Clone and run
+git clone <repository-url>
+cd hospital-saas
+cp .env.example .env
+docker-compose up --build
+
+# Access at:
+# Frontend: http://localhost:3000
+# Backend:  http://localhost:8000
+# Admin:    http://localhost:8000/admin/

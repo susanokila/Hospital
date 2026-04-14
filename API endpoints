@@ -1,0 +1,40 @@
+Authentication:
+POST /api/users/register/
+POST /api/users/login/
+POST /api/users/token/refresh/
+GET  /api/users/profile/
+POST /api/users/change-password/
+POST /api/users/logout/
+
+Patients:
+GET    /api/patients/
+POST   /api/patients/
+GET    /api/patients/{id}/
+PUT    /api/patients/{id}/
+DELETE /api/patients/{id}/
+GET    /api/patients/search/?q=
+GET    /api/patients/statistics/
+
+Appointments:
+GET    /api/appointments/
+POST   /api/appointments/
+GET    /api/appointments/{id}/
+PUT    /api/appointments/{id}/
+POST   /api/appointments/{id}/confirm/
+POST   /api/appointments/{id}/complete/
+POST   /api/appointments/{id}/cancel/
+GET    /api/appointments/today/
+
+Billing:
+GET    /api/billing/invoices/
+POST   /api/billing/invoices/
+GET    /api/billing/invoices/{id}/
+POST   /api/billing/invoices/{id}/mark_paid/
+POST   /api/billing/stk-push/
+POST   /api/billing/callback/
+GET    /api/billing/payments/
+
+Analytics:
+GET    /api/analytics/dashboard/
+GET    /api/analytics/revenue/
+GET    /api/analytics/patients/
