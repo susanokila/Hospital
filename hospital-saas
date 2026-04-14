@@ -1,0 +1,116 @@
+hospital-saas/
+├── ARCHITECTURE.md                    ✅
+├── IMPLEMENTATION_ROADMAP.md          ✅
+├── .env.example                       ✅
+├── docker-compose.yml                  ✅
+├── .github/workflows/ci-cd.yml        ✅
+├── database/schema.sql                ✅
+├── backend/
+│   ├── Dockerfile                      ✅
+│   ├── manage.py                       ✅
+│   ├── requirements.txt                ✅
+│   ├── config/
+│   │   ├── __init__.py
+│   │   ├── settings/
+│   │   │   ├── __init__.py
+│   │   │   ├── base.py                ✅
+│   │   │   ├── development.py
+│   │   │   └── production.py
+│   │   ├── urls.py                    ✅
+│   │   ├── wsgi.py
+│   │   └── asgi.py
+│   └── apps/
+│       ├── __init__.py
+│       ├── core/
+│       │   ├── __init__.py
+│       │   ├── apps.py
+│       │   └── middleware.py           ✅
+│       ├── hospitals/
+│       │   ├── __init__.py             ✅
+│       │   ├── apps.py
+│       │   ├── models.py               ✅
+│       │   ├── serializers.py          ✅
+│       │   ├── views.py                ✅
+│       │   ├── urls.py                 ✅
+│       │   └── admin.py                ✅
+│       ├── users/
+│       │   ├── __init__.py
+│       │   ├── apps.py
+│       │   ├── models.py               ✅
+│       │   ├── serializers.py          ✅
+│       │   ├── views.py                ✅
+│       │   ├── urls.py                 ✅
+│       │   ├── admin.py                ✅
+│       │   └── tests.py                ✅
+│       ├── patients/
+│       │   ├── __init__.py
+│       │   ├── apps.py
+│       │   ├── models.py               ✅
+│       │   ├── serializers.py          ✅
+│       │   ├── views.py                ✅
+│       │   ├── urls.py                 ✅
+│       │   ├── admin.py                ✅
+│       │   └── tests.py                ✅
+│       ├── billing/
+│       │   ├── __init__.py
+│       │   ├── apps.py
+│       │   ├── models.py               ✅
+│       │   ├── serializers.py         ✅
+│       │   ├── views.py                ✅
+│       │   ├── urls.py                 ✅
+│       │   ├── mpesa.py                ✅
+│       │   ├── admin.py
+│       │   └── tests.py                ✅
+│       ├── appointments/
+│       │   ├── __init__.py
+│       │   ├── apps.py
+│       │   ├── models.py               ✅
+│       │   ├── serializers.py         ✅
+│       │   ├── views.py                ✅
+│       │   ├── urls.py                 ✅
+│       │   └── admin.py
+│       └── analytics/
+│           ├── __init__.py
+│           ├── apps.py
+│           ├── models.py
+│           ├── views.py                ✅
+│           └── urls.py                 ✅
+├── frontend/
+│   ├── Dockerfile                      ✅
+│   ├── package.json                    ✅
+│   ├── tsconfig.json                   ✅
+│   ├── tailwind.config.js              ✅
+│   ├── postcss.config.js              ✅
+│   ├── next.config.js                  ✅
+│   ├── jest.config.js
+│   └── src/
+│       ├── __tests__/
+│       │   └── authStore.test.ts       ✅
+│       ├── lib/
+│       │   └── api.ts                  ✅
+│       ├── store/
+│       │   └── authStore.ts            ✅
+│       ├── components/
+│       │   ├── AuthProvider.tsx        ✅
+│       │   └── Sidebar.tsx             ✅
+│       └── app/
+│           ├── layout.tsx              ✅
+│           ├── globals.css             ✅
+│           ├── page.tsx                ✅
+│           ├── login/
+│           │   └── page.tsx            ✅
+│           ├── register/
+│           │   └── page.tsx            ✅
+│           ├── dashboard/
+│           │   └── page.tsx            ✅
+│           ├── patients/
+│           │   └── page.tsx            ✅
+│           ├── billing/
+│           │   └── page.tsx            ✅
+│           ├── appointments/
+│           │   └── page.tsx            ✅
+│           └── analytics/
+│               └── page.tsx            ✅
+└── nginx/
+    └── conf.d/
+        └── hospital.conf               ✅
